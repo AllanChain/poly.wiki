@@ -4,4 +4,4 @@ The module `poly` was designed to cope with regular polygons and groups of them.
 ## Insight
 The module consists of two major parts, namely `poly.py` and `tile.py` ,but you just need to run `import poly` as `__init__.py` does all the import work automaticly.
 - [core.py](https://github.com/AllanChain/poly/wiki/Core)
-- tile.py
+- [tile.py](https://github.com/AllanChain/poly/wiki/Tile)
