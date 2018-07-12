@@ -23,3 +23,16 @@ True
 >>> myrect.collide((25,60))
 False
 ```
+And several major functions are listed here:
+- `__init__(rect)`
+> The rect is a tuple formatted as `(topleftx,toplefty,width,height)`
+- `xywh(...)`
+> This just return the `rect` you passed while initiating
+- `(i)wh(...)`
+> This return a tuple as `(width,height)`
+> 
+> And if i is provided, it will return an integer
+- `(i)center(...)`
+> This return a tuple as `(centerx,centery)`
+> 
+> And if i is provided, it will return an integer
