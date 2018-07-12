@@ -18,4 +18,8 @@ Although `pygame` has a full-featured Rect class, I still defined it in my `core
 (25.0, 25.0)
 >>> myrect.icenter # integer center
 (25, 25)
+>>> myrect.collide((25,25))
+True
+>>> myrect.collide((25,60))
+False
 ```
