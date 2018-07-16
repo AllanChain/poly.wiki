@@ -1,3 +1,3 @@
 # tile.py
 In this file,
-PolyGroup and ComboGroup
+PolyGroup and ComboGroup is defined.
