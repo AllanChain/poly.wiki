@@ -18,10 +18,18 @@ def main():
     pg=ComboGroup((PolyGroup(base_poly=base1,EVEN=3,ODD=2,line=3),\
                 PolyGroup(base_poly=base3,EVEN=3,ODD=2,line=3),\
                 PolyGroup(base_poly=base2,EVEN=3,ODD=2,line=3)))
+    FontObj=pygame.font.SysFont('stliti',20)
+    x=0
     for g in pg.groups:
         for p in g:
             pygame.draw.polygon(DIS,(255,255,255),p.points,2)
+            text=FontObj.render(str(x),True,(0,255,255))
+            _rect=text.get_rect()
+            _rect.center=p.center
+            DIS.blit(text,_rect)
+            x+=1
         pygame.draw.rect(DIS,(255,255,255),g.rect.xywh,2)
+    pygame.image.save(DIS,'demo_img1.jpg')
     pygame.display.update()
     while True:
         time.sleep(0.2)
