@@ -3,7 +3,7 @@ In this file,
 PolyGroup and ComboGroup is defined.
 ## Brief Introduction
 Lat us have a look at a demo first:
-``python
+```python
 from poly import poly
 from poly import PolyGroup,ComboGroup
 import pygame
