@@ -49,8 +49,8 @@ import time
 pygame.init()
 DIS=pygame.display.set_mode((200,200))
 def main():
-    base1=poly(n=6,r=40,topleft=(10,50))
-    base2=poly(n=8,r=40,topleft=(100,50))
+    base1=poly(n=6,r=40,topleft=(10,10))
+    base2=poly(n=8,size=40,center=(100,140),lie=False)
     FontObj=pygame.font.SysFont('stliti',20)
     for p in (base1,base2):
         pygame.draw.polygon(DIS,(255,255,255),p.points,2)
@@ -70,9 +70,7 @@ def main():
             if event.type==QUIT:
                 pygame.quit()
                 return
-            if event.type==MOUSEBUTTONDOWN:
-                po=pg.collide(event.pos)
-                print(pg.get_neibors_by_num(pg.coord_to_num(po)))
-                print(po)
 main()
 ```
+- Output:
+- ![demo_img](https://github.com/AllanChain/poly/wiki/demo_img2.jpg)
