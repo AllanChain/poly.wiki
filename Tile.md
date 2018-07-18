@@ -2,7 +2,7 @@
 In this file,
 PolyGroup and ComboGroup is defined.
 ## Brief Introduction
-Lat us have a look at a demo first:
+Let us have a look at a demo first:
 ```python
 from poly import poly
 from poly import PolyGroup,ComboGroup
@@ -35,3 +35,5 @@ def main():
                 print(po)
 main()
 ```
+- And this is what was shown on the pygame window:
+- ![demo_img](https://github.com/AllanChain/poly/wiki/demo_img1.jpg)
