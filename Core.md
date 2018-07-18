@@ -36,3 +36,5 @@ And several major functions are listed here:
 > This return a tuple as `(centerx,centery)`
 > 
 > And if i is provided, it will return an integer
+- `collide(point)`
+> The point provided must be a tuple formatted as `(x,y)`
