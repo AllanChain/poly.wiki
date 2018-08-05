@@ -1,7 +1,6 @@
 # core.py
-In this file, basic classes are defined.
-- Polygon
-- [poly](#poly)
+In this file, basic classe [Polygon](#polygon) and function [poly](#poly) are defined.
+## Polygon
 ## poly
 Let us have a look at a demo to figure out how it works fast
 ```python
