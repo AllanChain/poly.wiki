@@ -37,3 +37,30 @@ main()
 ```
 - Output:
 - ![demo_img](https://github.com/AllanChain/poly/wiki/demo_img2.jpg)
+### Step-by-step
+The only whay to create a regular polygon is to use function `poly`
+```
+    Parameters
+    ----------
+    n : int
+        The number of edges the polygon has
+    r : int or float, optional
+        The radius of the circumscribed circle
+    size : int or float, optional
+        The length of a side. At least one of `r` and `size` should be specified. Will use r if both are provided
+    topleft : tuple(int,int), optional, default (0,0)
+        The topleft point of the outer square of the polygon
+    center : tuple(int,int), optional
+        The center of the outer square of the polygon. If both topleft and center are provided, only uses center.
+    lie : bool, optional, default True
+        whether the polygon lies
+    start_rad : int or float, optional
+        Strongly specify the angle in rad where the first point starts. Ignore lie if provided
+    rotate_rad : int or float, optional
+        Weakly specify the angle in rad where the first point starts. Add it on lie if provided
+
+    Returns
+    -------
+    poly_obj : Polygon
+        The Polygon object you required
+```
