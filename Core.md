@@ -64,3 +64,9 @@ The only whay to create a regular polygon is to use function `poly`
     poly_obj : Polygon
         The Polygon object you required
 ```
+As an example, let's have a look at the way we create polygons above.
+```
+    base1=poly(n=6,r=40,topleft=(10,10))
+    base2=poly(n=8,size=40,center=(100,140),lie=False)
+```
+You see, parameter `n` must be specified, and it's up to you to choose `r` or `size` to tell the size of the polygon; choose `topleft` or `center` to tell the position.
